@@ -1,0 +1,40 @@
+{
+  "name": "ghostdeps",
+  "version": "0.1.0",
+  "description": "Find dependencies the AI made up. Checks manifests AND the install commands inside Dockerfiles, CI configs and READMEs against the real registries.",
+  "type": "module",
+  "bin": {
+    "ghostdeps": "ghostdeps.mjs"
+  },
+  "files": [
+    "ghostdeps.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/ghostdeps.test.mjs",
+    "demo": "node ghostdeps.mjs fixtures/repo"
+  },
+  "keywords": [
+    "slopsquatting",
+    "hallucination",
+    "dependencies",
+    "supply-chain",
+    "npm",
+    "pypi",
+    "cargo",
+    "dockerfile",
+    "ci",
+    "cli",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maile456/ghostdeps.git"
+  },
+  "author": "maile456"
+}

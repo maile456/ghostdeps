@@ -1,0 +1,8 @@
+# runtime deps
+requests>=2.31.0
+flask==3.0.0
+langchain-community-utils==0.0.1
+pydantic[email]>=2.5
+pytest; extra == "test"
+-r dev-requirements.txt
+./local_pkg

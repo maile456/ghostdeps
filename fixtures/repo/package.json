@@ -1,0 +1,12 @@
+{
+  "name": "demo-api",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-hooks-next": "^2.0.0",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "axios-retry-helper": "1.0.0",
+    "vitest": "^2.1.0"
+  }
+}
